@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.1), transparent 35%),
+    #050816;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.5);
+}
